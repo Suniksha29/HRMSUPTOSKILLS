@@ -1,0 +1,43 @@
+/* Suppress Tailwind warnings - these directives are processed by PostCSS */
+/* @tailwind base; */
+/* @tailwind components; */
+/* @tailwind utilities; */
+
+/* Import Tailwind CSS */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Ensure responsive design works properly */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Remove default button styles for better control */
+button {
+  font-family: inherit;
+}
+
+/* Make all interactive elements have pointer cursor */
+button, a, [role="button"] {
+  cursor: pointer;
+}

@@ -1,0 +1,172 @@
+/* Enhanced styling for better responsiveness */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9fafb;
+}
+
+.sidebar {
+  width: 256px;
+  background: white;
+  border-right: 1px solid #e5e7eb;
+  height: 100vh;
+  position: fixed;
+  padding: 20px;
+}
+
+.main-content {
+  margin-left: 256px;
+  padding: 24px;
+  min-height: 100vh;
+}
+
+.event-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.event-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
+}
+
+.btn-join {
+  background: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-join:hover {
+  background: #1d4ed8;
+  transform: scale(1.02);
+}
+
+.btn-join:active {
+  transform: scale(0.98);
+}
+
+.btn-create {
+  background: #16a34a;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-create:hover {
+  background: #15803d;
+  transform: scale(1.02);
+}
+
+.btn-create:active {
+  transform: scale(0.98);
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+  
+  .main-content {
+    margin-left: 0;
+    padding: 16px;
+  }
+  
+  .event-card {
+    padding: 16px;
+    margin-bottom: 12px;
+  }
+  
+  .event-card h3 {
+    font-size: 16px;
+  }
+  
+  .event-card p {
+    font-size: 14px;
+  }
+  
+  .btn-join,
+  .btn-create {
+    padding: 8px 16px;
+    font-size: 14px;
+    width: 100%;
+  }
+  
+  body {
+    font-size: 14px;
+  }
+}
+
+/* Tablet Responsive Styles */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .sidebar {
+    width: 220px;
+  }
+  
+  .main-content {
+    margin-left: 220px;
+    padding: 20px;
+  }
+}
+
+/* Extra Small Devices */
+@media (max-width: 480px) {
+  .main-content {
+    padding: 12px;
+  }
+  
+  .event-card {
+    padding: 12px;
+    margin-bottom: 10px;
+  }
+  
+  .btn-join,
+  .btn-create {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+/* Ensure all buttons are accessible */
+button:focus,
+a:focus,
+[role="button"]:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Grid responsive adjustments */
+@media (max-width: 640px) {
+  .event-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .event-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1025px) {
+  .event-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
